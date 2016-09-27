@@ -1,5 +1,6 @@
 # Instrukcja instalacji
-* **Java 8 Development Kit SE** - obowiązkowe 
+## Java 8 Development Kit SE
+obowiązkowe 
 
 Należy ściągnąć i zainstalować JDK, w wersji 1.8+ (najlepiej najnowszy) z strony Oracla:
 
@@ -9,7 +10,8 @@ Ewentualnie można użyć Java EE 7 SDK Update 2+ (raczej i tak nie będziemy ko
 
 http://www.oracle.com/technetwork/java/javaee/downloads/index.html
 
-* Zmienna JAVA_HOME - Zalecane
+## Zmienna JAVA_HOME
+Zalecane
 
 Ustawić zmienną środowiskową JAVA_HOME 
 
@@ -17,7 +19,8 @@ Komputer -> Właściwości -> Zaawansowane Ustawienia Systemu -> Zmienne Środow
 
 Dodajemy nową zmienną systemową "JAVA_HOME" ze ścieżką do jdk'a. Np. C:\Program Files\Java\jdk1.8.0_40
 
-* Maven - Zalecane
+## Maven
+Zalecane
 
 Ściągamy Mavena w wersji 3.0+ (najlepiej najnowszego) ze strony Apache'a:
 
@@ -25,8 +28,14 @@ https://maven.apache.org/download.cgi
 
 Wypakowujemy Mavena w wygodne miejsce i dodajemy go do zmiennej PATH. Instrukcja jak powyzej, tylko zamiast dodawac nowa zmienna systemową znajdujemy zmienną PATH i dodajemy sciezke do katalogu /bin, np: C:\\Maven\bin
 
-* Apache Tomcat - ToDo
+## Spring Tool Suite 
+Opcjonalne
+//ToDo
 
-* Uruchomienie Projektu - ToDO
+## Baza
+Narazie brak
 
-* Baza - ToDo
+## Uruchomienie Projektu
+* Eclipse //ToDo
+* STS //ToDO
+* Maven //ToDo
