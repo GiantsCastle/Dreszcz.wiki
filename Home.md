@@ -28,3 +28,5 @@ Wypakowujemy Mavena w wygodne miejsce i dodajemy go do zmiennej PATH. Instrukcja
 * Apache Tomcat - ToDo
 
 * Uruchomienie Projektu - ToDO
+
+* Baza - ToDo
