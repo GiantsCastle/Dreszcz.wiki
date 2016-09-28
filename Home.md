@@ -59,4 +59,18 @@ Wypakowujemy Mavena w wygodne miejsce i dodajemy go do zmiennej PATH. Instrukcja
 Poprawnosc instalacji mozemy sprawdzic komenda `mvn -v`
 
 ## 4. Uruchomienie Projektu
-//ToDo
+### Repozytorium
+Klonujemy repozytorium z Gita. Mozemy uzyc linii komend lub uzyc dedykowanego narzedzia. Ja zuwyam Github Desktop i dla niego jest dalszy opis, ale rownie dobrze moze byc np. Source Treee.
+1. Logujemy sie na swoje konto GitHubowe
+2. Klonujemy repozytorium: + -> Clone -> Giant's Castle -> Dreszcz -> Clone. Wybieramy lokalizacje, domyslna to Dokumenty/GitHub/Dreszcz
+
+Lub z Git Shella:
+
+'git clone https://github.com/GiantsCastle/Dreszcz.git'
+
+Nastepnie zmieniamy branch na Java (tymczasowo!)
+
+### IDE
+Uruchamiamy wybrane IDE, tworzymy sobie nowy Workspace i importujemy do niego projekt: 
+
+File -> Import -> Existing Project into Workspace -> Wybieramy katalog (Dokumenty/GitHub/Dreszcz)
