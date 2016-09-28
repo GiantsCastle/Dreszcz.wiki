@@ -21,10 +21,19 @@ Narazie brak
 Wystarczy jedno z listy, ale polecam ktores IDE + i tak postawic sobie Mavena
 
 ### Spring Tool Suite 
-//ToDo
+Spring oferuje swoje wlasne srodowisko oparte na Eclipsie dostepne pod adresem: 
+
+https://spring.io/tools/sts/all
+
+Daje ono kilka feature'ow dla Springa ulatwiajacych prace z nim. Sciagamy i wypakowujemy
 
 ### Eclipse
-//ToDo
+
+Mozna tez uzyc normalnego Eclipsa:
+
+https://eclipse.org/downloads/eclipse-packages/
+
+Neona trzeba instalowac, starsze dystrubucje sie wypakowywuje. Mozna tez wygrzebac na martketplace plugin Springowy i opcjonalnie zainstalowac.
 
 ### InteliJ
 Nie mam - jak ktos korzysta niech sie podzieli wiedza
