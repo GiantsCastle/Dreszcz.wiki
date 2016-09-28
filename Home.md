@@ -12,11 +12,11 @@ http://www.oracle.com/technetwork/java/javaee/downloads/index.html
 
 Poprawnosc instalacji mozemy sprawdzic komenda `java -version`
 
-## Baza
+## 2. Baza
 
 Narazie brak
 
-## Uruchomienie
+## 3. Srodowisko
 
 Wystarczy jedno z listy, ale polecam ktores IDE + i tak postawic sobie Mavena
 
@@ -25,6 +25,9 @@ Wystarczy jedno z listy, ale polecam ktores IDE + i tak postawic sobie Mavena
 
 ### Eclipse
 //ToDo
+
+### InteliJ
+Nie mam - jak ktos korzysta niech sie podzieli wiedza
 
 ### Maven
 
@@ -46,5 +49,5 @@ Wypakowujemy Mavena w wygodne miejsce i dodajemy go do zmiennej PATH. Instrukcja
 
 Poprawnosc instalacji mozemy sprawdzic komenda `mvn -v`
 
-#### Uruchomienie Projektu
+## 4. Uruchomienie Projektu
 //ToDo
