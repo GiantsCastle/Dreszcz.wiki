@@ -74,3 +74,13 @@ Nastepnie zmieniamy branch na Java (tymczasowo!)
 Uruchamiamy wybrane IDE, tworzymy sobie nowy Workspace i importujemy do niego projekt: 
 
 File -> Import -> Existing Project into Workspace -> Wybieramy katalog (Dokumenty/GitHub/Dreszcz)
+
+### Uruchomienie
+* STS - Run As -> Spring Boot App
+* Eclipse - Run As -> Maven Build -> spring-boot:run
+* Maven - //ToDo
+
+## 5. Inne
+### Zmiana formatowania domyślnego:
+* Dla workspace'a: Window -> Preferences -> General -> Workspace -> Text file encoding -> UTF-8
+* Dla JSP: Window -> Preferences -> Web -> JSP Files -> Encoding -> ISO 10646/Unicode(UTF-8)
