@@ -13,7 +13,7 @@
 		dao.addCharacter(User user, String characterName, int gold, int agility, int stamina, int luck);`
 
 
-**# 2. Pobieranie wartości danego pola. #**
+# 2. Pobieranie wartości danego pola.
 
 1. Sprawdzenie czy dane drzwi są otwarte - argumentami jest obiekt klasy Character i String z nr drzwi w formacie "xxx" np. "002". Numery drzwi powinny być numerami paragrafów w których występują tak aby móc je łatwo zlokalizować. Metoda jest typu boolean i zwraca wartość true(drzawi otwarte) lub false(drzwi zamknięte).
 
@@ -25,7 +25,7 @@
 `		`		Dao dao = new Dao();
                                 Character character = dao.getCharacter(lond characterId);`
 
-# Info 
+#3. Informacje dodatkowe
 
 1. Przed pierwszym zbudowaniem bazy należy dodać w pliku persitence.xml następujące property:
 
