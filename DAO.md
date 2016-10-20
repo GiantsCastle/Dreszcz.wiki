@@ -23,7 +23,7 @@
 
 2. Pobieranie obiektu typu Character w oparciu o jego numer id.
 `		`		Dao dao = new Dao();
-                                Character character = dao.getCharacter(lond characterId);`
+                                Character character = dao.getCharacter(long characterId);`
 
 #3. Informacje dodatkowe
 
@@ -31,5 +31,5 @@
 
 			<property name="hibernate.hbm2ddl.auto" value="create" />
 
-Spowoduję to zbudowanie całego schematu bazy od nowa i ewentualnie nadpisanie już istniejącego, dlatego też, przy dalszym testowaniu należy tę linię usunąć, tak aby wcześniej zapisane rekordy nam się nie usuwały.
+Spowoduję to zbudowanie całego schematu bazy od nowa i ewentualnie nadpisanie już istniejącego, dlatego też, przy dalszym testowaniu należy tę linię usunąć, tak aby wcześniej zapisane rekordy nam się nie usuwały. Jeśli chcemy przetestować tylko to czy dany schemat tworzy się prawidłowo można użyć value="create-drop" - schemat zostanie natychmiast wyczyszczony po prawidłowym zbudowaniu.
 
