@@ -1,4 +1,4 @@
-**# 1.Tworzenie obiektów w bazie. #**
+# 1.Tworzenie obiektów w bazie.
 
 1. Tworzenie nowego użytkownika - argumentami metody są Stringi.
 
@@ -25,7 +25,7 @@
 `		`		Dao dao = new Dao();
                                 Character character = dao.getCharacter(lond characterId);`
 
-# Info # 
+# Info 
 
 1. Przed pierwszym zbudowaniem bazy należy dodać w pliku persitence.xml następujące property:
 
